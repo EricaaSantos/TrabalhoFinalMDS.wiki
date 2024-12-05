@@ -3,7 +3,7 @@
 
 1. Gestor do Sistema:
 
--criar, editar e remover quartos:O gestor deve poder adicionar novos quartos ao sistema, editar as suas características (capacidade, número de camas, tipo de vista, etc.) e remover quartos quando necessário. 
+-Criar, editar e remover quartos:O gestor deve poder adicionar novos quartos ao sistema, editar as suas características (capacidade, número de camas, tipo de vista, etc.) e remover quartos quando necessário. 
 -Alterar propriedades dos quartos a qualquer momento: Possibilidade de atualizar as informações de qualquer quarto.
 -Verificar e registar manutenções: Capacidade de verificar quais quartos precisam de manutenção, o tipo de manutenção necessária e registar todas as manutenções realizadas. 
 -Gerir reservas: Possibilidade de registar a ocupação dos quartos, associar ocorrências às estadias e sugerir quartos para reservas, considerando as restrições. 
