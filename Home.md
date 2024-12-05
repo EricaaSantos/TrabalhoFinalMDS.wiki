@@ -7,6 +7,7 @@ Bem-vindo à Wiki do projeto de Gestão de Hotéis. Este projeto visa desenvolve
 - [Requisitos de Utilizador](./Requisitos-de-Utilizador)
 - [Requisitos de Sistema](./Requisitos-de-Sistema)
 - [Diagrama de Use Cases](./Diagrama-de-Use-Cases)
+- [Descrição textual do Diagrama de Use Cases](./Descricao-textual-use-cases)
 - [Diagrama de Classes](./Diagrama-de-Classes)
 - [Diagrama de Sequências de uma Atividade](./Diagrama-de-Sequências)
 - [Diagrama de Atividades para uma Atividade](./Diagrama-de-Atividades)
