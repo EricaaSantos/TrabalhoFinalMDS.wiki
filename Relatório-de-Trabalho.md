@@ -21,3 +21,14 @@ Descreve a interação entre os objetos do sistema ao longo do tempo para execut
 
   - Diagrama de Atividades
 Representa o fluxo de atividades para processos específicos, como manutenção ou gestão de reservas. Ele ilustra as decisões, ações e fluxos possíveis dentro do sistema.
+
+**Visão Geral do Projeto**
+
+O projeto será estruturado para garantir segurança, escalabilidade e usabilidade. A implementação de funcionalidades será priorizada com base em requisitos funcionais e não funcionais, assegurando que o sistema atenda às necessidades de diferentes utilizadores. Além disso, todos os dados serão tratados de forma a respeitar as normas de proteção de dados (como o GDPR), e o acesso será controlado de acordo com os diferentes níveis de permissão.
+
+Esta abordagem modular permitirá o desenvolvimento de um sistema eficiente e alinhado às exigências práticas da gestão hoteleira.
+
+**Maiores desafios encontrados**
+
+  - As ligações realizadas nos diagramas de Use Cases, podem ter diferentes abordagens a nível de interpretação, então apesar de concordar-mos que esta é a forma como todas as ações e Use Cases trabalham de forma mais realista e racional, poderão haver outras abordagens que conectem melhor algumas funcionalidades.
+
