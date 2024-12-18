@@ -18,7 +18,7 @@
   - Gestão de Dados dos Hóspedes: Registar os dados pessoais dos hóspedes no sistema.
 
 4. **Confirmação de Reservas**:
-  - Confirmação de Reservas pelos Funcionários: As reservas feitas pelos hóspedes devem ser confirmadas pelo gestor ou pelos funcionários do hotel.
+  - Confirmação de Reservas pelos Funcionários ou gestor: As reservas feitas pelos hóspedes devem ser confirmadas pelo gestor ou pelos funcionários do hotel.
 
 5. **Avaliações de Hóspedes**:
   - Registo de Avaliações: Após cada estadia, os hóspedes podem registrar as suas avaliações no sistema, disponível até 1 mês após o fim da estadia.
