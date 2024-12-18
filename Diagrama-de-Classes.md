@@ -10,4 +10,4 @@
 
    - Uma Reserva pode ter várias Ocorrências, e uma Ocorrência está associada a uma Reserva
 
-   - Gestor e Funcionário herdam de Pessoa.
+   - Gestor, Funcionário e hóspede herdam de Pessoa.
