@@ -1,7 +1,7 @@
 # Requisitos do Sistema
 
 1.  **Gestão de Quartos**:
-   - O sistema deve permitir a criação, leitura, atualização e remoção (CRUD) de quartos.
+   - O sistema deve permitir a criação, leitura, atualização e remoção de quartos.
    - Atributos do Quarto: Devem ser geridos atributos como capacidade máxima de hóspedes, número de camas, tipo de vista, se tem cozinha ou não, número de casas de banho e se tem varanda ou não.
    - Atualização em Tempo Real: Qualquer propriedade dos quartos deve poder ser atualizada a qualquer momento pelo gestor.
 
